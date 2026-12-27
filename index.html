@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es-BO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EXTINRAM, extintores en El Alto</title>
+<meta name="description" content="Venta, recarga y mantenimiento de extintores, oxígeno medicinal, gases especiales y seguridad industrial en El Alto, Bolivia. Cotiza por WhatsApp.">
+<meta name="theme-color" content="#28346f">
+<meta property="og:title" content="EXTINRAM, Seguridad Industrial &amp; Servicios">
+<meta property="og:description" content="Venta, recarga y mantenimiento de extintores en El Alto. Cotiza por WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2328346f'/%3E%3Cpath d='M11 13q0-3 3-3h4q3 0 3 3v14H11zM14 6h4v3h-4zM18 5l7-2v2l-7 3z' fill='%23e0202b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<p class="cinta solo-propuesta">Propuesta de diseño para EXTINRAM, hecha por ArezDev. Todavía no es la página oficial.</p>
+
+<header class="barra">
+  <a class="logo" href="#inicio" aria-label="EXTINRAM, inicio">
+    <svg viewBox="0 0 34 48" aria-hidden="true"><path d="M8 21q0-7 7-7h4q7 0 7 7v25H8z" fill="#e0202b"/><path d="M14 8h6v6h-6zM19 6l13-4v3L20 10z" fill="#fff"/><path d="M14 10Q3 9 3 22v10" fill="none" stroke="#fff" stroke-width="2.4"/></svg>
+    <span><b>EXTINRAM</b><small>Seguridad Industrial &amp; Servicios</small></span>
+  </a>
+  <button class="menu" aria-expanded="false" aria-controls="nav">Menú</button>
+  <nav id="nav">
+    <a href="#servicios">Servicios</a>
+    <a href="#cual">Cuál necesito</a>
+    <a href="#estado">Recarga</a>
+    <a href="#uso">Cómo se usa</a>
+    <a href="#productos">Productos</a>
+    <a href="#sucursales">Sucursales</a>
+    <a class="btn rojo" href="#cotizar">Cotizar</a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+<!-- ================= PORTADA ================= -->
+<section class="portada" id="inicio">
+  <canvas id="polvo" aria-hidden="true"></canvas>
+  <div class="dicho">
+    <h1>Que tu extintor funcione el día que lo necesites</h1>
+    <p>Venta, recarga y mantenimiento de extintores en El Alto y La Paz. También oxígeno medicinal, gases especiales y seguridad industrial.</p>
+    <div class="acciones">
+      <a class="btn rojo" data-wa="Hola EXTINRAM, quiero información sobre extintores.">Escribir por WhatsApp</a>
+      <a class="btn linea" href="#cual">Ver cuál necesito</a>
+    </div>
+  </div>
+  <div class="equipo" id="equipo" data-estado="lleno">
+    <svg viewBox="0 0 560 760" role="img" aria-label="Extintor rojo con su manómetro, manguera y tarjeta de inspección">
+      <defs>
+        <linearGradient id="rojo"><stop offset="0" stop-color="#8d0c15"/><stop offset=".2" stop-color="#d3151f"/><stop offset=".34" stop-color="#f0434a"/><stop offset=".48" stop-color="#d8161f"/><stop offset="1" stop-color="#7d0911"/></linearGradient>
+        <linearGradient id="metal"><stop offset="0" stop-color="#7f858c"/><stop offset=".35" stop-color="#f2f4f5"/><stop offset="1" stop-color="#70767d"/></linearGradient>
+        <linearGradient id="papel"><stop offset="0" stop-color="#c9ccd2"/><stop offset=".3" stop-color="#fff"/><stop offset=".6" stop-color="#fbfbfb"/><stop offset="1" stop-color="#b9bdc6"/></linearGradient>
+        <clipPath id="cuerpo"><path d="M130 340C130 272 178 250 208 240H272C302 250 350 272 350 340V712Q350 740 322 740H158Q130 740 130 712Z"/></clipPath>
+      </defs>
+      <!-- manguera -->
+      <path d="M206 192C96 168 62 250 74 360C84 450 104 520 92 566C84 598 66 606 44 608" fill="none" stroke="#0c0f1c" stroke-width="24" stroke-linecap="round"/>
+      <path d="M204 187C98 164 58 246 70 358C80 448 99 516 87 562" fill="none" stroke="#4a5068" stroke-width="4" stroke-linecap="round"/>
+      <path d="M58 594L6 586V632L58 622Z" fill="#0c0f1c"/><path d="M6 586h7v46H6z" fill="#565c74"/>
+      <!-- cuerpo -->
+      <g clip-path="url(#cuerpo)">
+        <path d="M120 230h240v520H120z" fill="url(#rojo)"/>
+        <path d="M120 716h240v34H120z" fill="#14172a"/>
+        <path d="M130 396h220v232H130z" fill="url(#papel)"/>
+        <path d="M130 396h220v44H130z" fill="#f2c200"/>
+        <path d="M130 628h220v7H130z" fill="#6d0810" opacity=".5"/>
+      </g>
+      <g fill="#151a36" font-family="Fira, sans-serif" text-anchor="middle">
+        <text x="240" y="426" font-size="23" font-weight="800">Polvo químico seco</text>
+        <text x="240" y="548" font-size="15" font-weight="600">Para fuegos A, B y C</text>
+        <text x="240" y="580" font-size="13">1. Jala el seguro  2. Apunta a la base</text>
+        <text x="240" y="600" font-size="13">3. Aprieta  4. Barre de lado a lado</text>
+      </g>
+      <path d="M182 460l26 46h-52z" fill="#17803d"/><path d="M218 462h44v44h-44z" fill="#cf1420"/><circle cx="298" cy="484" r="23" fill="#1c5cb0"/>
+      <g fill="#fff" font-family="Fira, sans-serif" font-weight="800" font-size="24" text-anchor="middle"><text x="182" y="501">A</text><text x="240" y="493">B</text><text x="298" y="493">C</text></g>
+      <path d="M130 500h16l-6-6z" fill="none"/>
+      <path d="M66 470h70" stroke="#14172a" stroke-width="9"/>
+      <!-- válvula -->
+      <path d="M216 214h48v30h-48z" fill="url(#metal)"/><path d="M208 150h64v68h-64z" fill="url(#metal)"/>
+      <path d="M262 176C310 178 350 186 392 214L386 228C346 204 306 198 262 200Z" fill="#23283f"/>
+      <g class="palanca"><path d="M218 158L230 132C280 126 340 112 402 78L410 92C352 130 300 146 262 158Z" fill="#2f3654"/><path d="M230 132C280 126 340 112 402 78L404 83C344 117 284 131 230 138Z" fill="#7480ac"/></g>
+      <g class="seguro"><path d="M196 148h84" stroke="#e8eaee" stroke-width="5"/><circle cx="184" cy="148" r="14" fill="none" stroke="#e8eaee" stroke-width="5"/></g>
+      <!-- manómetro -->
+      <circle cx="240" cy="188" r="33" fill="#9aa0a8"/><circle cx="240" cy="188" r="28" fill="#fff"/>
+      <g fill="none" stroke-width="8"><path d="M222.500 200A21 21 0 0 1 228 171.700" stroke="#d3151f"/><path d="M230 169.500A21 21 0 0 1 250 169.500" stroke="#17803d"/><path d="M252 171.700A21 21 0 0 1 257.500 200" stroke="#d3151f"/></g>
+      <g class="aguja"><path d="M237.500 192L240 166L242.500 192Z" fill="#111"/></g><circle cx="240" cy="188" r="4" fill="#111"/>
+      <!-- cordel de la tarjeta -->
+      <path d="M262 224C320 232 400 250 440 292" fill="none" stroke="#e9e3d0" stroke-width="3"/>
+    </svg>
+    <div class="tarjeta" aria-live="polite">
+      <strong id="t-estado">Cargado</strong>
+      <p id="t-texto">Aguja en verde: listo para usarse.</p>
+      <button id="t-boton">Presiona la palanca</button>
+    </div>
+  </div>
+  <svg class="nube" viewBox="0 0 1600 150" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 150V96C40 58 110 60 140 92C170 40 270 34 312 82C350 52 420 56 446 92C486 46 590 40 634 90C676 58 740 62 770 98C812 62 900 58 938 98C980 70 1050 72 1082 104C1130 78 1190 82 1220 110C1270 92 1330 94 1360 116C1420 102 1500 106 1600 120V150Z"/></svg>
+</section>
+
+<!-- ================= SERVICIOS ================= -->
+<section class="servicios" id="servicios">
+  <h2>Qué hacemos</h2>
+  <ul class="estante">
+    <li><svg viewBox="0 0 120 170" aria-hidden="true"><path d="M44 170V72q0-16 14-18h16q14 2 14 18v98z" fill="#cf1420"/><path d="M52 72q0-10 6-12v110h-6z" fill="#f0575d"/><path d="M44 96h44v36H44z" fill="#fff"/><path d="M44 96h44v9H44z" fill="#f2c200"/><path d="M59 40h14v14H59z" fill="#9aa0a8"/><path d="M60 38l38-14 2 6-34 16z" fill="#232a4d"/><path d="M60 46Q30 42 32 80v38" fill="none" stroke="#232a4d" stroke-width="6"/><path d="M27 114h10l3 20H24z" fill="#232a4d"/></svg>
+      <h3>Venta de extintores</h3><p>Para auto, casa, negocio e industria, según lo que tengas que proteger.</p><a href="#cotizar" data-serv="Compra de extintores">Cotizar extintor</a></li>
+    <li><svg viewBox="0 0 120 170" aria-hidden="true"><path d="M52 128h16v42H52z" fill="#9aa0a8"/><circle cx="60" cy="78" r="54" fill="#232a4d"/><circle cx="60" cy="78" r="45" fill="#fff"/><g fill="none" stroke-width="12"><path d="M34 98A33 33 0 0 1 40 52" stroke="#cf1420"/><path d="M44 49A33 33 0 0 1 76 49" stroke="#17803d"/><path d="M80 52A33 33 0 0 1 86 98" stroke="#cf1420"/></g><path d="M56 84L66 42L65 85Z" fill="#111"/><circle cx="60" cy="82" r="6" fill="#111"/></svg>
+      <h3>Recarga y mantenimiento</h3><p>Revisión, carga nueva y presión correcta para que el equipo vuelva a servir.</p><a href="#cotizar" data-serv="Recarga y mantenimiento">Pedir recarga</a></li>
+    <li><svg viewBox="0 0 120 170" aria-hidden="true"><path d="M40 170V62q0-22 20-26q20 4 20 26v108z" fill="#d9dde3"/><path d="M40 70V62q0-22 20-26q20 4 20 26v8z" fill="#fff" stroke="#c3c8d0"/><path d="M48 62q0-12 6-18v126h-6z" fill="#fff"/><path d="M52 20h16v18H52z" fill="#9aa0a8"/><path d="M44 12h32v10H44z" fill="#232a4d"/><path d="M40 98h40v34H40z" fill="#1c5cb0"/><text x="60" y="122" fill="#fff" font-family="Fira" font-weight="800" font-size="20" text-anchor="middle">O₂</text></svg>
+      <h3>Oxígeno medicinal</h3><p>Venta de botellones y recarga de oxígeno medicinal.</p><a href="#cotizar" data-serv="Oxígeno medicinal">Consultar oxígeno</a></li>
+    <li><svg viewBox="0 0 120 170" aria-hidden="true"><path d="M20 170V76q0-18 15-21q15 3 15 21v94z" fill="#28346f"/><path d="M46 170V54q0-20 17-24q17 4 17 24v116z" fill="#5b6377"/><path d="M53 54q0-10 5-16v132h-5z" fill="#8991a6"/><path d="M76 170V86q0-16 13-19q13 3 13 19v84z" fill="#cf1420"/><path d="M29 42h12v14H29zM56 16h14v16H56zM83 54h12v14H83z" fill="#9aa0a8"/></svg>
+      <h3>Gases especiales</h3><p>Dinos qué gas usas y para qué equipo, y te confirmamos disponibilidad.</p><a href="#cotizar" data-serv="Gases especiales">Consultar gas</a></li>
+    <li><svg viewBox="0 0 120 170" aria-hidden="true"><path d="M22 170L30 104q14-10 22-10l8 12 8-12q8 0 22 10l8 66z" fill="#f26a1b"/><path d="M36 101l9-4v73H34z" fill="#ffe34d"/><path d="M84 101l-9-4v73h11z" fill="#ffe34d"/><path d="M27 132h66l1 11H26z" fill="#ffe34d"/><path d="M26 66q0-38 34-38t34 38z" fill="#f2c200"/><path d="M18 64h84q4 0 4 5t-4 5H18q-4 0-4-5t4-5z" fill="#d9a900"/><path d="M54 24h12v40H54z" fill="#d9a900"/></svg>
+      <h3>Seguridad industrial</h3><p>Equipos de protección y prevención para tu gente y tu lugar de trabajo.</p><a href="#cotizar" data-serv="Seguridad industrial">Cotizar equipos</a></li>
+  </ul>
+</section>
+
+<!-- ================= CUÁL NECESITO ================= -->
+<section class="cual" id="cual">
+  <div class="cab"><h2>¿Qué quieres proteger?</h2><p>Cada fuego se apaga con algo distinto. Toca tu caso y mira qué extintor le toca.</p></div>
+  <div class="elige">
+    <div class="lugares" id="lugares" role="group" aria-label="Lugar que quieres proteger"></div>
+    <article class="ficha" id="ficha" aria-live="polite"></article>
+  </div>
+  <dl class="clases" id="clases"></dl>
+</section>
+
+<!-- ================= ESTADO Y RECARGA ================= -->
+<section class="estado" id="estado">
+  <div class="reloj">
+    <svg viewBox="0 0 400 364" role="img" aria-label="Manómetro de extintor">
+      <path d="M170 310h60v54h-60z" fill="#9aa0a8"/>
+      <circle cx="200" cy="170" r="160" fill="#28346f"/><circle cx="200" cy="170" r="142" fill="#fff"/>
+      <g fill="none" stroke-width="38"><path d="M124 246A107 107 0 0 1 146 77.500" stroke="#cf1420"/><path d="M152 74A107 107 0 0 1 248 74" stroke="#17803d"/><path d="M254 77.500A107 107 0 0 1 276 246" stroke="#cf1420"/></g>
+      <g fill="#151a36" font-family="Fira, sans-serif" font-weight="600" font-size="16" text-anchor="middle"><text x="145" y="188">Vacío</text><text x="200" y="118">Bien</text><text x="255" y="188">Exceso</text></g>
+      <g id="aguja2"><path d="M192 182L200 66L208 182Z" fill="#111"/></g><circle cx="200" cy="170" r="15" fill="#111"/>
+    </svg>
+    <label for="presion">Mueve la aguja como la ves en tu extintor</label>
+    <input id="presion" type="range" min="-120" max="120" value="-72" step="1">
+    <p id="lectura" aria-live="polite"></p>
+  </div>
+  <div class="revisa">
+    <h2>¿Tu extintor todavía sirve?</h2>
+    <p>Míralo una vez al mes. Son dos minutos y no necesitas herramientas.</p>
+    <ul>
+      <li><b>Aguja en verde.</b> Los de CO₂ no tienen manómetro: se controlan por peso.</li>
+      <li><b>Seguro y precinto en su lugar.</b> Si falta el precinto, alguien pudo usarlo.</li>
+      <li><b>Manguera sana.</b> Sin grietas ni nada tapando la boquilla.</li>
+      <li><b>Cilindro sin golpes ni óxido.</b> Es un envase a presión.</li>
+      <li><b>Tarjeta con fecha vigente.</b> Si no se lee, no se sabe.</li>
+    </ul>
+    <form class="fecha" id="f-fecha">
+      <label for="mes">¿Cuándo fue la última recarga?</label>
+      <input id="mes" type="month">
+      <p id="proxima" aria-live="polite"></p>
+      <div class="acciones"><a class="btn azul" id="ag-cal" target="_blank" rel="noopener">Guardar en Google Calendar</a><a class="btn borde" id="ag-wa" target="_blank" rel="noopener">Pedir recarga</a></div>
+    </form>
+  </div>
+</section>
+
+<section class="proceso">
+  <h2>Cómo se recarga un extintor</h2>
+  <ol>
+    <li><h3>Revisión</h3><p>Se mira cilindro, válvula, manguera y fecha.</p></li>
+    <li><h3>Vaciado</h3><p>Se quita la presión y se retira el polvo viejo.</p></li>
+    <li><h3>Limpieza</h3><p>Se limpia la válvula y se cambian los sellos gastados.</p></li>
+    <li><h3>Carga</h3><p>Entra agente nuevo, pesado según la capacidad.</p></li>
+    <li><h3>Presión</h3><p>Se presuriza hasta que la aguja queda en verde.</p></li>
+    <li><h3>Control</h3><p>Se buscan fugas y se pone precinto y tarjeta.</p></li>
+  </ol>
+  <p class="nota solo-propuesta">Por confirmar: es el proceso general del rubro. EXTINRAM debe validar sus pasos y garantía.</p>
+</section>
+
+<!-- ================= CÓMO SE USA ================= -->
+<section class="uso" id="uso">
+  <div class="cab"><h2>Cuatro movimientos, pocos segundos</h2><p>Un extintor portátil dura muy poco. Conviene saber esto antes de necesitarlo.</p></div>
+  <ol>
+    <li><svg viewBox="0 0 200 150" aria-hidden="true"><path d="M88 60h54v90H88z" fill="#fff"/><path d="M96 34h38v28H96z" fill="#ffd5d7"/><path d="M100 30l78-20 3 10-66 24z" fill="#fff"/><path d="M62 46h66" stroke="#28346f" stroke-width="7"/><circle cx="46" cy="46" r="16" fill="none" stroke="#28346f" stroke-width="7"/><path d="M26 80H6m0 0l9-9m-9 9l9 9" stroke="#fff" stroke-width="6" fill="none"/></svg><h3>Jala el seguro</h3><p>Gira el anillo y tira hasta romper el precinto.</p></li>
+    <li><svg viewBox="0 0 200 150" aria-hidden="true"><path d="M146 150c-26 0-36-18-30-38 4-14 18-20 18-42 20 10 24 26 24 36 4-4 6-8 6-14 16 18 20 58-18 58z" fill="#ffb400"/><path d="M146 150c-12 0-16-9-13-19 2-7 9-11 10-21 13 10 21 40 3 40z" fill="#fff"/><path d="M6 44l52 26-10 18L0 62z" fill="#28346f"/><path d="M64 84l48 50" stroke="#fff" stroke-width="6" stroke-dasharray="12 9"/><path d="M96 142h22v-22" fill="none" stroke="#fff" stroke-width="6"/></svg><h3>Apunta a la base</h3><p>A la base del fuego, no a las llamas, desde unos 2 o 3 metros.</p></li>
+    <li><svg viewBox="0 0 200 150" aria-hidden="true"><path d="M66 74h60v76H66z" fill="#fff"/><path d="M76 50h40v26H76z" fill="#ffd5d7"/><path d="M106 60c30 0 54 6 76 20l-6 11c-22-12-44-16-70-16z" fill="#28346f"/><path d="M78 48l6-14c36 0 68 2 102 12l-4 13c-34-8-60-8-88-4z" fill="#fff"/><path d="M150 4v26m0 0l-9-9m9 9l9-9M150 122V98m0 0l-9 9m9-9l9 9" stroke="#fff" stroke-width="6" fill="none"/></svg><h3>Aprieta la palanca</h3><p>Firme y sin soltar. Si sueltas, la descarga se corta.</p></li>
+    <li><svg viewBox="0 0 200 150" aria-hidden="true"><path d="M100 0l14 40H86z" fill="#28346f"/><path d="M94 42L18 128h164L106 42z" fill="#fff" opacity=".9"/><path d="M34 142h132M34 142l11-8m-11 8l11 8M166 142l-11-8m11 8l-11 8" stroke="#fff" stroke-width="6" fill="none"/></svg><h3>Barre de lado a lado</h3><p>Avanza de a poco hasta que no quede llama. No le des la espalda.</p></li>
+  </ol>
+  <p class="aviso">Solo para un fuego que recién empieza y con la salida detrás de ti. Si crece o hay mucho humo, sal, cierra la puerta y llama a Bomberos al <a href="tel:119">119</a>.</p>
+</section>
+
+<!-- ================= PRODUCTOS ================= -->
+<section class="productos" id="productos">
+  <h2>Productos destacados</h2>
+  <div class="vitrina">
+    <article class="p1">
+      <svg viewBox="0 0 360 330" aria-hidden="true"><path d="M0 306h360v24H0z" fill="#0f1739"/>
+        <g id="ex"><path d="M176 306V112q0-28 26-34h36q26 6 26 34v194z" fill="#cf1420"/><path d="M188 112q0-20 12-28v222h-12z" fill="#ef5057"/><path d="M176 150h88v72h-88z" fill="#fff"/><path d="M176 212h88v10h-88z" fill="#f2c200"/><path d="M186 162h30v7h-30zM186 176h66v5h-66zM186 187h58v5h-58z" fill="#28346f"/><path d="M176 294h88v12h-88z" fill="#111"/><path d="M206 54h28v24h-28z" fill="#aab0b8"/><path d="M206 52l66-24 4 9-58 26z" fill="#dfe2e8"/><path d="M208 62Q146 54 152 130v84" fill="none" stroke="#0a0f26" stroke-width="11"/><path d="M143 208h18l4 34h-26z" fill="#0a0f26"/></g>
+        <g transform="translate(-62 92) scale(.7)"><path d="M176 306V112q0-28 26-34h36q26 6 26 34v194z" fill="#cf1420"/><path d="M188 112q0-20 12-28v222h-12z" fill="#ef5057"/><path d="M176 150h88v72h-88z" fill="#fff"/><path d="M176 212h88v10h-88z" fill="#f2c200"/><path d="M186 162h30v7h-30zM186 176h66v5h-66zM186 187h58v5h-58z" fill="#28346f"/><path d="M176 294h88v12h-88z" fill="#111"/><path d="M206 54h28v24h-28z" fill="#aab0b8"/><path d="M206 52l66-24 4 9-58 26z" fill="#dfe2e8"/><path d="M208 62Q146 54 152 130v84" fill="none" stroke="#0a0f26" stroke-width="11"/><path d="M143 208h18l4 34h-26z" fill="#0a0f26"/></g></svg>
+      <div><h3>Extintor industrial Amerex</h3><p>De 20 y 30 libras, origen americano y certificación UL. Para plantas, talleres grandes y depósitos.</p><a class="btn claro" data-wa="Hola EXTINRAM, quiero precio del extintor Amerex de 20 o 30 libras.">Preguntar precio</a></div>
+    </article>
+    <article class="p2">
+      <svg viewBox="0 0 460 190" aria-hidden="true"><path d="M150 62L460 0V190L150 128Z" fill="#fff" opacity=".55"/><path d="M8 70q0-8 8-8h92l22-14h22v94h-22l-22-14H16q-8 0-8-8z" fill="#f26a1b"/><path d="M8 74q0-12 8-12h92l22-14v12L110 74z" fill="#ff9a57"/><path d="M130 48h22v94h-22z" fill="#1b1f33"/><path d="M58 80h34v14H58z" fill="#1b1f33"/><path d="M152 56h6v78h-6z" fill="#fff"/></svg>
+      <div><h3>Linterna antiexplosiva Energizer</h3><p>LED ATEX de 1 W y 45 lúmenes, con hasta 80 horas de duración. Para minería, refinerías y plantas de gas.</p><a class="btn azul" data-wa="Hola EXTINRAM, ¿tienen disponible la linterna Energizer ATEX?">Ver si queda stock</a></div>
+    </article>
+    <article class="p3"><h3>Oxígeno medicinal</h3><p>Venta de botellones y recarga. Ten a mano la indicación del médico y el tamaño de tu botellón.</p><p><b>En casa:</b> lejos de la cocina y de cigarrillos, de pie y sujeto, y sin grasa ni aceite en la válvula.</p><a class="btn azul" data-wa="Hola EXTINRAM, necesito información sobre oxígeno medicinal.">Consultar oxígeno</a></article>
+  </div>
+  <p class="nota oscura solo-propuesta">Por confirmar: stock, precios y catálogo completo. Los dibujos se cambian por fotos propias de EXTINRAM.</p>
+</section>
+
+<!-- ================= PREGUNTAS ================= -->
+<section class="preguntas" id="preguntas">
+  <h2>Preguntas de siempre</h2>
+  <div>
+    <details open><summary>Lo usé solo un segundo. ¿Hay que recargarlo?</summary><p>Sí. Después de abrir la válvula queda polvo en el cierre y la presión se escapa de a poco, aunque la aguja siga en verde ese día.</p></details>
+    <details><summary>Nunca lo usé. ¿Igual necesita servicio?</summary><p>Sí. Con el tiempo el polvo se compacta, los sellos se resecan y la presión baja. Lo habitual es un mantenimiento cada año.</p></details>
+    <details><summary>¿Cuántos extintores necesita mi negocio?</summary><p>Depende de los metros, de lo que guardas y de por dónde se sale. Mándanos esos datos por WhatsApp y te orientamos.</p></details>
+    <details><summary>¿Puedo recargar un extintor comprado en otro lado?</summary><p>Escríbenos con una foto de la etiqueta y del cilindro, y te decimos si se puede recargar.</p></details>
+    <details><summary>¿Dónde conviene colgarlo?</summary><p>A la vista, cerca de una salida y sin nada delante. Que cualquiera lo saque sin buscar llave ni mover cosas.</p></details>
+  </div>
+</section>
+
+<!-- ================= COTIZAR ================= -->
+<section class="cotizar" id="cotizar">
+  <form id="f-cotiza">
+    <h2>Pide tu cotización</h2>
+    <p>Llena lo que sepas. El mensaje se arma solo y se abre en WhatsApp para que lo envíes.</p>
+    <label for="c-serv">Necesito</label>
+    <select id="c-serv"><option>Recarga y mantenimiento</option><option>Compra de extintores</option><option>Oxígeno medicinal</option><option>Gases especiales</option><option>Seguridad industrial</option></select>
+    <div class="dos">
+      <div><label for="c-cant">Cantidad</label><input id="c-cant" type="number" min="1" max="999" value="1" inputmode="numeric"></div>
+      <div><label for="c-zona">Zona</label><input id="c-zona" maxlength="60" placeholder="Ej. Villa Adela" autocomplete="address-level3"></div>
+    </div>
+    <label for="c-nombre">Tu nombre o empresa</label>
+    <input id="c-nombre" maxlength="60" autocomplete="name">
+    <label for="c-det">Detalle (opcional)</label>
+    <textarea id="c-det" rows="3" maxlength="300" placeholder="Ej. son de 10 libras, de polvo"></textarea>
+  </form>
+  <div class="chat">
+    <p>Así llega tu mensaje</p>
+    <pre id="c-msj"></pre>
+    <a class="btn rojo" id="c-enviar" target="_blank" rel="noopener">Abrir en WhatsApp</a>
+  </div>
+</section>
+
+<!-- ================= SUCURSALES ================= -->
+<section class="sucursales" id="sucursales">
+  <h2>Dónde estamos</h2>
+  <div id="l-suc"></div>
+  <p class="contacto"><a data-tel></a><a data-correo></a><a data-fb target="_blank" rel="noopener">Facebook</a><span data-horario></span></p>
+  <p class="nota oscura solo-propuesta">Por confirmar: horario de atención, si recogen los extintores a domicilio y qué ciudad figura en cada dirección.</p>
+</section>
+</main>
+
+<footer>
+  <p><b>EXTINRAM</b> Seguridad Industrial &amp; Servicios, El Alto, Bolivia</p>
+  <p>Página hecha por <b>ArezDev</b></p>
+</footer>
+<a class="flota" data-wa="Hola EXTINRAM, quiero hacer una consulta.">WhatsApp</a>
+<script src="js/datos.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
